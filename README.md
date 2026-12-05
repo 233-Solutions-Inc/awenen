@@ -21,8 +21,6 @@ The proxy sits between your visitors and your site. It forwards every request to
 unchanged and reports each one to Awenen, which is what fills your dashboard.
 
 - **It fails open.** If anything of Awenen's goes wrong, requests still reach your site.
-- **It reports; it does not block yet.** This release records traffic. Rules and challenges
-  come in a later release.
 - **It is small.** A quarter of a CPU and 512 MB suits most sites.
 
 ## Run it
@@ -65,8 +63,7 @@ tag: pin the version you run, and move to a new one when you choose to.
 
 ## Help
 
-[Open an issue](https://github.com/233-Solutions-Inc/awenen/issues/new) for a problem with
-the proxy.
+Write to [support@awenen.com](mailto:support@awenen.com).
 
 ---
 
