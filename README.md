@@ -68,3 +68,4 @@ Write to [support@awenen.com](mailto:support@awenen.com).
 ---
 
 Awenen is a product of [233 Solutions Inc.](https://www.233solutions.ca)
+© 2026 233 Solutions Inc. All rights reserved.
