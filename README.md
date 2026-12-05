@@ -14,13 +14,14 @@ of your site. The full documentation is at [awenen.com/docs](https://awenen.com/
 ## The proxy
 
 ```
-ghcr.io/233-solutions-inc/awenen-proxy:0.1.0
+ghcr.io/233-solutions-inc/awenen-proxy:0.2.0
 ```
 
 The proxy sits between your visitors and your site. It forwards every request to your site
 unchanged and reports each one to Awenen, which is what fills your dashboard.
 
 - **It fails open.** If anything of Awenen's goes wrong, requests still reach your site.
+- **It comes out quickly.** One change sends visitors straight to your site again.
 - **It is small.** A quarter of a CPU and 512 MB suits most sites.
 
 ## Run it
@@ -35,7 +36,7 @@ docker run -d --name awenen-proxy --network my-site \
   -e Awenen__Key="$AWENEN_KEY" \
   -e Awenen__IngestUrl=https://ingest.awenen.com/v1/events \
   --restart unless-stopped \
-  ghcr.io/233-solutions-inc/awenen-proxy:0.1.0
+  ghcr.io/233-solutions-inc/awenen-proxy:0.2.0
 ```
 
 Then send your visitors to port `8080` instead of your site. Port `8081` serves the proxy's
@@ -54,6 +55,7 @@ site runs:
 - [Quickstart](https://awenen.com/docs/quickstart): from a new site to events on your dashboard
 - [Install the proxy](https://awenen.com/docs/proxy/install)
 - [Configuration](https://awenen.com/docs/proxy/configuration): every setting and its default
+- [If the proxy fails](https://awenen.com/docs/proxy/reliability): probes, failover, and how to take the proxy out of the path
 - [Troubleshooting](https://awenen.com/docs/proxy/troubleshooting): what to check when traffic or events go missing
 
 ## Versions
