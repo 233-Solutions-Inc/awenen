@@ -14,7 +14,7 @@ of your site. The full documentation is at [awenen.com/docs](https://awenen.com/
 ## The proxy
 
 ```
-ghcr.io/233-solutions-inc/awenen-proxy:0.2.0
+ghcr.io/233-solutions-inc/awenen-proxy:0.5.0
 ```
 
 The proxy sits between your visitors and your site. It forwards every request to your site
@@ -36,7 +36,7 @@ docker run -d --name awenen-proxy --network my-site \
   -e Awenen__Key="$AWENEN_KEY" \
   -e Awenen__IngestUrl=https://ingest.awenen.com/v1/events \
   --restart unless-stopped \
-  ghcr.io/233-solutions-inc/awenen-proxy:0.2.0
+  ghcr.io/233-solutions-inc/awenen-proxy:0.5.0
 ```
 
 Then send your visitors to port `8080` instead of your site. Port `8081` serves the proxy's
@@ -57,6 +57,7 @@ site runs:
 - [Configuration](https://awenen.com/docs/proxy/configuration): every setting and its default
 - [If the proxy fails](https://awenen.com/docs/proxy/reliability): probes, failover, and how to take the proxy out of the path
 - [Troubleshooting](https://awenen.com/docs/proxy/troubleshooting): what to check when traffic or events go missing
+- [Common questions](https://awenen.com/docs/proxy/faq): what a deploy does to the proxy, and how it updates
 
 ## Versions
 
